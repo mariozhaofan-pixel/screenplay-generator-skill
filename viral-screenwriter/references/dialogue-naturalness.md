@@ -33,6 +33,7 @@
 | 少叫名字 | 熟人之间只在叫住、警告、翻脸时喊全名；首次出场仍要让观众自然听到名字 | 整场不称名，最后一句：“陈立冬。” |
 | 口语句法：省主语，成分补在句末，语气词跟着人走 | 书面整句没人这样说 | “挺沉的，这箱子。”“走了啊，他？” |
 | 大事小说 | 情绪越重，说出来的常常越小 | 不写“你怎么能骗我”，写“你说过周五回来的。” |
+| 落点句把分量最重的词留到最后出口，后面不拖尾巴 | 最后出口的词留在耳朵里；只用于钩子、集尾、揭破和包袱句，日常应答照口语句法 | 不写“是我把你的名字从名单上划掉的你知道吗”，写“名单上你的名字，是我划的。” |
 | 措辞随对象和手上的事变 | 对上级更挑字眼，手上有活话就断 | 她一边给母亲梳头一边说：“别动……那笔钱，我没打算要。……低头。” |
 
 ## 排查：哪些句子是作者在说话
@@ -76,4 +77,4 @@
 
 ## 方法来源
 
-机器文本特征参考[维基百科 AI 写作特征](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)与[中文去AI味写作规则](https://github.com/tangwenwen-md/chinese-de-ai-writing)的短剧台词部分；流行判据的对照结果参考[少数派的实测整理](https://sspai.com/post/115346)。剧作者对模型对白的反馈参考 [Dramatron](https://arxiv.org/abs/2209.14958)与 [Art or Artifice](https://arxiv.org/abs/2309.14556)；逐角色重读参考 [HoLLMwood](https://arxiv.org/abs/2406.11683)的分角色生成；自查精度参考[职业作家改写研究](https://arxiv.org/html/2409.14509v5)。交代信息与潜台词参考 [Scriptnotes 357](https://johnaugust.com/2018/scriptnotes-ep-357-this-title-is-an-example-of-exposition-transcript)和 [Final Draft 的潜台词文章](https://www.finaldraft.com/blog/how-to-write-subtext-in-dialogue)；拒绝的延迟、改口与插入问句参考[会话分析讲义](https://learn.lboro.ac.uk/ludata/cx/ca-tutorials/ttlecture04CAbasics.htm)。以上为辅助来源，示例均为本页新写，不冒充 Coffee Break 原文，不声称已经测得传播增益。
+机器文本特征参考[维基百科 AI 写作特征](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing)与[中文去AI味写作规则](https://github.com/tangwenwen-md/chinese-de-ai-writing)的短剧台词部分；流行判据的对照结果参考[少数派的实测整理](https://sspai.com/post/115346)。剧作者对模型对白的反馈参考 [Dramatron](https://arxiv.org/abs/2209.14958)与 [Art or Artifice](https://arxiv.org/abs/2309.14556)；逐角色重读参考 [HoLLMwood](https://arxiv.org/abs/2406.11683)的分角色生成；自查精度参考[职业作家改写研究](https://arxiv.org/html/2409.14509v5)。交代信息与潜台词参考 [Scriptnotes 357](https://johnaugust.com/2018/scriptnotes-ep-357-this-title-is-an-example-of-exposition-transcript)和 [Final Draft 的潜台词文章](https://www.finaldraft.com/blog/how-to-write-subtext-in-dialogue)；拒绝的延迟、改口与插入问句参考[会话分析讲义](https://learn.lboro.ac.uk/ludata/cx/ca-tutorials/ttlecture04CAbasics.htm)；落点句的词序依据《剧本》第12章与《游戏剧本怎么写》11-4。以上为辅助来源，示例均为本页新写，不冒充 Coffee Break 原文，不声称已经测得传播增益。

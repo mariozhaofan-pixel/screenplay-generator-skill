@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "package": "viral-screenwriter",
-  "edition": "2026-11-27-v20-feishu",
+  "edition": "2026-12-10-v21-feishu",
   "path_base": "package-root",
   "files": [
     {
       "path": "INSTALL.md",
-      "bytes": 7976,
-      "sha256": "c7e01f5d3562f57f06e60b9640e0a806c8f1226931858b0fb2182c3a3f523b8d"
+      "bytes": 8044,
+      "sha256": "2aa1ecaa07b2021d5ff70f6ef4dae4a8a43f42ad9d7b2e5cf6d739edb79bf3cf"
     },
     {
       "path": "SKILL.md",
-      "bytes": 16010,
-      "sha256": "996f185032f27a2ae8b946c03f56f64a0be42091016a72bce2c9fef6b8335c64"
+      "bytes": 16735,
+      "sha256": "ca004379e053108fc651525b1037ffb8224109364cdd2b7f6608b73052241a37"
     },
     {
       "path": "assets/evidence/README.md",
@@ -116,8 +116,8 @@
     },
     {
       "path": "references/coffee-break-method.md",
-      "bytes": 4725,
-      "sha256": "53d90686db3d7dbce55bc70c584785ab86b526ddea88d7d6cf9cce60c4000a35"
+      "bytes": 5086,
+      "sha256": "de064e7d97c4658fcd6d14852a923326113f7b6fa56916d630192ef8c3951ceb"
     },
     {
       "path": "references/coffee-break/appendix-notes.md",
@@ -126,8 +126,8 @@
     },
     {
       "path": "references/coffee-break/ch01-story.md",
-      "bytes": 8661,
-      "sha256": "9d045999859073e73798eeb1005cbd2ba5dcf85ef806456cbae3cc7c4c97a121"
+      "bytes": 9787,
+      "sha256": "c9dd26e32ec9dfdbb27ad76ffcfe7bf6b6ff0b227ab67ed09da7087ba6c5f791"
     },
     {
       "path": "references/coffee-break/ch02-structure.md",
@@ -136,38 +136,38 @@
     },
     {
       "path": "references/coffee-break/ch03-outline.md",
-      "bytes": 11500,
-      "sha256": "1dfad99c343ffb8e3a9a5b7b198b8877e9553de05427d936671749f05d48849c"
+      "bytes": 12199,
+      "sha256": "f29c77beb840472ddc253204f59ce8c6be77605f6db54b644f4d2fa35375c0ec"
     },
     {
       "path": "references/coffee-break/ch04-character.md",
-      "bytes": 6834,
-      "sha256": "6d98b61ca723ee1e463a4aea46dae593db0b0c63a17674bad309a6614553a8f5"
+      "bytes": 7895,
+      "sha256": "70dcb18b34d8404ac805801026e49967bd0205abf10c64a89391bb0bfb379e70"
     },
     {
       "path": "references/coffee-break/ch05-draft.md",
-      "bytes": 7391,
-      "sha256": "85c9ca053c7f926cbd02ab0f63b4916f91d09d28c27d650636ecdb7ece11f67b"
+      "bytes": 8917,
+      "sha256": "4e8148f5717a9da01e5893168caf2c6ef2da94b756fddd687679c7a7d61c367a"
     },
     {
       "path": "references/coffee-break/ch06-dialogue.md",
-      "bytes": 4695,
-      "sha256": "1bfa9b6c1438849e3c6cefbbf992bc3f838e7def96b816dbf673d68493f8df06"
+      "bytes": 5454,
+      "sha256": "15e735fa44ed6fb58cf39cbbaf27f5d0045295480ad59153378c3a216d1118d2"
     },
     {
       "path": "references/coffee-break/ch07-rewrite.md",
-      "bytes": 16490,
-      "sha256": "09b57b8e2fd37c709facb8199c36e86bf554228abc6a1d8222d9fc3a15197294"
+      "bytes": 18353,
+      "sha256": "67e9fe55ec962b0d701fb5b540643ffd411e83a50a0f054268761b068aa5ba32"
     },
     {
       "path": "references/coffee-break/ch08-polish.md",
-      "bytes": 5954,
-      "sha256": "cac02cc3f7a691c726896468a42cc425f6db685cb92fef8f7287e01c56e0bcce"
+      "bytes": 6664,
+      "sha256": "a12c7052c8b97a5aaa570831933905698fe00ed2bf159334ed69dfd8e85099cd"
     },
     {
       "path": "references/coffee-break/ch09-finalize.md",
-      "bytes": 3028,
-      "sha256": "d749d0ab2c571bda9b4dfbf683c50ef2cfa9ae403358122409e2462d29c03d79"
+      "bytes": 3604,
+      "sha256": "32b5a5e28b105f5e3e502700c32a2aa6d425e59a5cd2fc62d8ab61e71c982fc1"
     },
     {
       "path": "references/coffee-break/ch10-pitch.md",
@@ -191,8 +191,8 @@
     },
     {
       "path": "references/dialogue-naturalness.md",
-      "bytes": 9291,
-      "sha256": "177cf7984401b3959b33499ab5585ad18f7d91db342d5bb11e3125746ec02006"
+      "bytes": 9681,
+      "sha256": "dab6f373db9f5c150953076a3257a282adb73cf60fa1bf07ef3a83ca2e06aa1b"
     },
     {
       "path": "references/dialogue-performance.md",
@@ -231,8 +231,8 @@
     },
     {
       "path": "references/exercise-orchestration.md",
-      "bytes": 5099,
-      "sha256": "1f5f597c12d42c32283defb2d2f6e1df08a1c4af6f5679ef8d178d5c2d84794d"
+      "bytes": 7245,
+      "sha256": "24a5d6e955e39d80bfb25f7a83cc33d7a5e9ddc76149da09d7b6ada0cf04a83d"
     },
     {
       "path": "references/feishu-workspace.md",
@@ -240,19 +240,39 @@
       "sha256": "d12eee739e2b6bf2b84572792af001eaef8b69e11f34265ea9c2ceb2373214ed"
     },
     {
+      "path": "references/library/craft-cast.md",
+      "bytes": 6457,
+      "sha256": "dbdffc2516ec64bb7787972b1862e9f88425ef661af88ea4c2c093e22af50921"
+    },
+    {
+      "path": "references/library/craft-premise.md",
+      "bytes": 14196,
+      "sha256": "b767ed2a12b2b9647b6ba92507523a67fbb59a8097d7b87191eff2ed9b8b9ebf"
+    },
+    {
+      "path": "references/library/craft-scene.md",
+      "bytes": 11645,
+      "sha256": "5ea7a442da02f09caf45b9bf8d248f37623b4c7c9a1db1e9298f9d3807e54d37"
+    },
+    {
+      "path": "references/library/craft-structure.md",
+      "bytes": 9814,
+      "sha256": "e7a2a43800b02f4a68d00132c946fc0142ba4bfcb3ac707df9bae1e0c50fe6cf"
+    },
+    {
       "path": "references/library/supplement-cron.md",
-      "bytes": 10853,
-      "sha256": "cd8723dda9a8097075db81351ad0afed8a562b7d002ac5fc8d6134d7524b37dc"
+      "bytes": 10945,
+      "sha256": "667c2ec5522a70740c3630c4eaf8ddb67fe32b789eca85bf514924f0b93c7805"
     },
     {
       "path": "references/library/supplement-snyder.md",
-      "bytes": 3013,
-      "sha256": "474b0e7cca1b47f168f7df9d12842330bf9d13b379505395d62f13d227c7f969"
+      "bytes": 3104,
+      "sha256": "71f055273ea90306a64c37bc7f48f3db7678f7bbd288a910702fe67a229551de"
     },
     {
       "path": "references/library/supplement-walter.md",
-      "bytes": 9379,
-      "sha256": "6d7f9ee955fa24d72d65e79168c68380de30329b658be8599b481404fec0c4d9"
+      "bytes": 9480,
+      "sha256": "2adab0239372c22d3ee8985c8320cb6c64f027f1f1876e9e664e13c21d008f3e"
     },
     {
       "path": "references/media-tools.md",
@@ -261,8 +281,8 @@
     },
     {
       "path": "references/method-cards.md",
-      "bytes": 5739,
-      "sha256": "f813e6582324111c48eafaf92b9dce2ecf50e073a2116f7f5dd2e493cdfa3225"
+      "bytes": 9926,
+      "sha256": "965c058d3cdd9ea3cad02207d4c1fe687f6b1d07ba9a60ef3b0aa2112a45beaa"
     },
     {
       "path": "references/microdrama-compliance.md",
@@ -275,24 +295,29 @@
       "sha256": "16e07dc4ad855f55323d6b5659b2d05ba228ba88cd86544b4d36ece561310486"
     },
     {
+      "path": "references/project-evaluation.md",
+      "bytes": 6294,
+      "sha256": "a238538e178cb5b0b38b36bd9d61a075f5e7d2ef8f06ae7d474c387c44e835b0"
+    },
+    {
       "path": "references/project-feedback.md",
       "bytes": 1717,
       "sha256": "22d0a4f855a696d0842872e8afab2f24122aa2757c77615ee87909a9630e6c6f"
     },
     {
       "path": "references/reference-to-original.md",
-      "bytes": 12361,
-      "sha256": "1d59cb9ad99f99e2578974d0f6611cf48221edc199ef4c49a6a174cd57cc7fa5"
+      "bytes": 12435,
+      "sha256": "f46ee1046ac8b1f2bf23ea5c4e360fd318f0b7e9af2606133f5ce3de95fec604"
     },
     {
       "path": "references/research-protocol.md",
-      "bytes": 12539,
-      "sha256": "c35e3cc5be699526b1adfffc6bdcefe1bdca5b25b517b481504b0bd918c370fc"
+      "bytes": 14562,
+      "sha256": "a59dfd697223a5e95ed1c78dcb3439693604a620aa03f4c53fec435e57aa350f"
     },
     {
       "path": "references/screenplay-format.md",
-      "bytes": 9312,
-      "sha256": "2b66d60b515782c371debefe004da3f85d2db691c9ac782f27fa4f659617dfdb"
+      "bytes": 9370,
+      "sha256": "73267d45ec1473328e02c2946d20e09b62e2059ff806b2ddba8accc96e3741f0"
     },
     {
       "path": "references/shortform-craft.md",
@@ -306,8 +331,8 @@
     },
     {
       "path": "references/story-scene-structure.md",
-      "bytes": 12365,
-      "sha256": "5cff0b564f7d86abf19f798610b1f9683bd3481e686bb38d4e72346679d94e6a"
+      "bytes": 12423,
+      "sha256": "caa33658aa48c8ff6522527d3d0234c082f37b8eebd33acb4a46e7ffc66b7dce"
     },
     {
       "path": "references/storyboard-contract.md",
@@ -359,8 +384,8 @@
   ],
   "entrypoint": "SKILL.md",
   "layout": "method-cards-v1",
-  "packaging_revision": "2026-11-27-v20-dual-editions",
-  "release_version": "v20",
-  "release_date": "2026-11-27",
+  "packaging_revision": "2026-12-10-v21-dual-editions",
+  "release_version": "v21",
+  "release_date": "2026-12-10",
   "workspace_edition": "feishu"
 }
