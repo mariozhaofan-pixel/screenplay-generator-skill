@@ -1,6 +1,6 @@
 # 爆款编剧skill：飞书版（含视频模块）
 
-版本：2026-12-10 v21 飞书版
+版本：2026-12-13 v22 飞书版
 
 与本地版共用同一套编剧方法卡，飞书协作为可选模式。这个目录可以整体复制到另一台电脑；包内文字资料、模板、执行卡与视频反推代码不依赖原电脑的盘符或用户名。普通编剧功能独立可用，视频模型提示词按需交给你已安装的导演skill。
 
@@ -45,6 +45,7 @@
 
 | 功能 | 通用依赖 | 随包入口 |
 |---|---|---|
+| 默认格式剧本结构预检（可选） | Python 3.10+，标准库即可 | `scripts/check_screenplay.py`，范围与用法见[剧本格式](references/screenplay-format.md#交付前检查) |
 | 包完整性、逐镜稿结构检查 | Python 3.10+，标准库即可 | `scripts/verify_portable.py`、`scripts/validate_output.py` |
 | 飞书增量同步计划与冲突检查 | Python 3.11+，标准库即可（`check_environment.py --mode sync` 可查）；脚本自身不联网 | `scripts/plan_feishu_sync.py`；实际上传使用独立飞书连接器或CLI |
 | 视频全帧与音轨准备 | Python、numpy、Pillow、FFmpeg/FFprobe | `modules/video-reverse-storyboard/scripts/prepare_video_evidence.py` |

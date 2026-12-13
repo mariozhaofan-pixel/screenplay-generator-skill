@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "package": "viral-screenwriter",
-  "edition": "2026-12-10-v21-feishu",
+  "edition": "2026-12-13-v22-feishu",
   "path_base": "package-root",
   "files": [
     {
       "path": "INSTALL.md",
-      "bytes": 8044,
-      "sha256": "2aa1ecaa07b2021d5ff70f6ef4dae4a8a43f42ad9d7b2e5cf6d739edb79bf3cf"
+      "bytes": 8241,
+      "sha256": "6c3593496b9a01d8613897b5d20774fbeab580a7eb5f0b2ab0d7162cd6d2c0e7"
     },
     {
       "path": "SKILL.md",
-      "bytes": 16735,
-      "sha256": "ca004379e053108fc651525b1037ffb8224109364cdd2b7f6608b73052241a37"
+      "bytes": 15481,
+      "sha256": "4372043b5e0585564efe8ce0b288aa3abe92d4ddabc86b8a87a1e9da446b52d5"
     },
     {
       "path": "assets/evidence/README.md",
@@ -41,8 +41,8 @@
     },
     {
       "path": "assets/templates/screenplay-template.md",
-      "bytes": 822,
-      "sha256": "53a6097e420eddbfac12a12f5bdf70dc763466126deaa72e99a0fb8f71727e7a"
+      "bytes": 971,
+      "sha256": "20962a45f8905eb9010493b367a29e272bfc6bcc6ed456ac97da496d0e6d6fa4"
     },
     {
       "path": "modules/video-reverse-storyboard/MODULE.md",
@@ -111,13 +111,13 @@
     },
     {
       "path": "references/character-theme.md",
-      "bytes": 7390,
-      "sha256": "3159131246c5f4ce51df9716ec2626dad2fa8093e69b4a454d2894a991cbd232"
+      "bytes": 8016,
+      "sha256": "b0bd9c9b12805b8a88063df13367264e38849550bcf63904f397141a4474a5dc"
     },
     {
       "path": "references/coffee-break-method.md",
-      "bytes": 5086,
-      "sha256": "de064e7d97c4658fcd6d14852a923326113f7b6fa56916d630192ef8c3951ceb"
+      "bytes": 6016,
+      "sha256": "64cdd32ad84cdd766c46e27eb80eafd109e856899b279abd7b210c547203fd3f"
     },
     {
       "path": "references/coffee-break/appendix-notes.md",
@@ -196,13 +196,13 @@
     },
     {
       "path": "references/dialogue-performance.md",
-      "bytes": 7480,
-      "sha256": "551fb7c04d685644a1b5d52ec30271ededfaf59936cf04b47c5493bd3c355867"
+      "bytes": 7898,
+      "sha256": "cf0fce67b43ff70fea50882cc7ef994dfe7c6fa35c5761cdf75c0468fd49360c"
     },
     {
       "path": "references/director-handoff.md",
-      "bytes": 6916,
-      "sha256": "e456be305d0807f48278b1b81f1bc003dde2d27fc6235dcc2a6512fc13463517"
+      "bytes": 7181,
+      "sha256": "b596aeb86890e09552be55c8402145f00a24bd08cfb969a1f396f4a90ca5f8d1"
     },
     {
       "path": "references/dynamic-viral-rules.md",
@@ -231,8 +231,8 @@
     },
     {
       "path": "references/exercise-orchestration.md",
-      "bytes": 7245,
-      "sha256": "24a5d6e955e39d80bfb25f7a83cc33d7a5e9ddc76149da09d7b6ada0cf04a83d"
+      "bytes": 6549,
+      "sha256": "106539752b71c6b186920e9f4e8d31607f3d07e6bdd26160628a22bc412557af"
     },
     {
       "path": "references/feishu-workspace.md",
@@ -291,13 +291,13 @@
     },
     {
       "path": "references/project-delivery.md",
-      "bytes": 7993,
-      "sha256": "16e07dc4ad855f55323d6b5659b2d05ba228ba88cd86544b4d36ece561310486"
+      "bytes": 6098,
+      "sha256": "e64df325f1350465a0e9507631492b39b24c9344d02b700fa643b0ad344d5c62"
     },
     {
       "path": "references/project-evaluation.md",
-      "bytes": 6294,
-      "sha256": "a238538e178cb5b0b38b36bd9d61a075f5e7d2ef8f06ae7d474c387c44e835b0"
+      "bytes": 7129,
+      "sha256": "8a2a13c252cc91c22a083a9bb70c26c475cf674a2aff1867fa09ccac78a2afa2"
     },
     {
       "path": "references/project-feedback.md",
@@ -306,8 +306,8 @@
     },
     {
       "path": "references/reference-to-original.md",
-      "bytes": 12435,
-      "sha256": "f46ee1046ac8b1f2bf23ea5c4e360fd318f0b7e9af2606133f5ce3de95fec604"
+      "bytes": 15332,
+      "sha256": "3e4a3eee4914923586cb58360849718bc8d0a81d4310add47518c7f7db09e6d8"
     },
     {
       "path": "references/research-protocol.md",
@@ -315,9 +315,14 @@
       "sha256": "a59dfd697223a5e95ed1c78dcb3439693604a620aa03f4c53fec435e57aa350f"
     },
     {
+      "path": "references/scene-texture.md",
+      "bytes": 4524,
+      "sha256": "c9f7291d589c6853de43b23d41a81b14c6a6e4d64cbabcc891bd4a4f24dc62bc"
+    },
+    {
       "path": "references/screenplay-format.md",
-      "bytes": 9370,
-      "sha256": "73267d45ec1473328e02c2946d20e09b62e2059ff806b2ddba8accc96e3741f0"
+      "bytes": 9919,
+      "sha256": "a190edc6a8c50f7909c8d76ae4a822ec21429fcc567e9ebd757cbacdbeee5384"
     },
     {
       "path": "references/shortform-craft.md",
@@ -326,13 +331,13 @@
     },
     {
       "path": "references/soul-questioning.md",
-      "bytes": 3927,
-      "sha256": "5d4214cfb03706a4822c1be8f1168debaed33e4f12bae042a97d0fac716aff49"
+      "bytes": 3638,
+      "sha256": "e0b7c8063ea9fe1b7c637e29fa31efc04f45b566c76a348d8a7134a2bc5c9f64"
     },
     {
       "path": "references/story-scene-structure.md",
-      "bytes": 12423,
-      "sha256": "caa33658aa48c8ff6522527d3d0234c082f37b8eebd33acb4a46e7ffc66b7dce"
+      "bytes": 12630,
+      "sha256": "6b62cf8554e6837f96ee96e94ccf4f9c82524a86c2981d18563cbe3776453dec"
     },
     {
       "path": "references/storyboard-contract.md",
@@ -360,6 +365,11 @@
       "sha256": "b6825c2dabcedfed88bec2547de25b0b5c7bcc69922f93955f4d3e32639bfd66"
     },
     {
+      "path": "scripts/check_screenplay.py",
+      "bytes": 6412,
+      "sha256": "59a08f380d0f10d8e03e714873421648bb39e908665b5a592275a0837cf54992"
+    },
+    {
       "path": "scripts/plan_feishu_sync.py",
       "bytes": 17084,
       "sha256": "0ac0954624b6f8ebcf8be51da5b88ef9deb058c00d578e8f23dee133f6f62288"
@@ -384,8 +394,8 @@
   ],
   "entrypoint": "SKILL.md",
   "layout": "method-cards-v1",
-  "packaging_revision": "2026-12-10-v21-dual-editions",
-  "release_version": "v21",
-  "release_date": "2026-12-10",
+  "packaging_revision": "2026-12-13-v22-dual-editions",
+  "release_version": "v22",
+  "release_date": "2026-12-13",
   "workspace_edition": "feishu"
 }

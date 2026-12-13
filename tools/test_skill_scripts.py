@@ -126,6 +126,86 @@ class ValidateOutputTests(unittest.TestCase):
             self.assertEqual(run("validate_output.py", str(self.draft), "--mode", mode).returncode, 2)
 
 
+class CheckScreenplayTests(unittest.TestCase):
+    front = ("# 《夜班》\n**项目类型：** 悬疑短剧\n一句话介绍：店员遇到昨天的自己。\n"
+             "## 项目梗概\n她把收银条藏进钱包。\n**人物小传**：\n林岚：夜班店员。\n")
+    body = "## **第　一　集　《失物》**\n**1-1　便利店　夜　内**\n△林岚收起小票。\n"
+    second = "第2集：来电\n2-1街口 夜 外/内\n林岚（OS）：第三集？钩子和 CUT001 都删了。\n"
+    end = "**后续故事情节节奏：**\n第三集：林岚离开了小镇。\n"
+
+    def inspect_draft(self, draft, status=0, scope="full"):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "中文 稿件.md"
+            data = draft.encode("utf-8-sig") if isinstance(draft, str) else draft
+            path.write_bytes(data)
+            result = run("check_screenplay.py", str(path), "--scope", scope)
+            self.assertEqual(result.returncode, status, result.stdout + result.stderr)
+            self.assertEqual(path.read_bytes(), data)
+            self.assertEqual(list(path.parent.iterdir()), [path])
+            report = json.loads(result.stdout)
+            self.assertEqual(report["ok"], status == 0)
+            self.assertEqual(bool(report["errors"]), status != 0)
+            if status == 1:
+                self.assertTrue(all(i["line"] >= 1 for i in report["errors"]))
+            return report
+
+    def test_silent_action_monologue_and_planning(self):
+        report = self.inspect_draft(self.front + self.body + self.second + self.end)
+        self.assertEqual(report["episodes"], 2)
+        self.inspect_draft(self.body, 0, "body")
+        self.inspect_draft(self.second, 0, "body")
+        self.inspect_draft(self.front + self.body + "后续故事情节节奏：已完结。")
+        summary = self.front.replace("她把", "第一集：她把").split("\n", 1)[1]
+        self.assertEqual(self.inspect_draft(summary + self.body + self.end)["warnings"][0]["line"], 1)
+
+    def test_fields_and_order(self):
+        full = self.front + self.body + self.end
+        for bad in (full.replace("项目类型", "题材"), full.replace("悬疑短剧", ""),
+                    full.replace("项目梗概", "人物小传"), full.replace("林岚：夜班店员。", "待补充"),
+                    full.replace("第三集：林岚离开了小镇。", ""), self.front + self.end + self.body,
+                    self.front + self.body, self.body + self.front + self.end):
+            with self.subTest(draft=bad):
+                self.inspect_draft(bad, 1)
+        self.inspect_draft(full, 1, "body")
+
+    def test_batch_limit_and_hidden_expansion(self):
+        pair = self.front + self.body + self.second
+        self.inspect_draft(pair + self.second + self.end, 1)
+        self.inspect_draft(pair + self.end + "3-1街口 日 外\n△她上车。", 1)
+        self.inspect_draft(pair + "后续故事情节节奏：3-1街口 日 外\n林岚：等等。", 1)
+
+    def test_each_episode_requires_head_and_performance(self):
+        for bad in ("", "1-1街口 日 外\n△她走了。", "第一集\n△她走了。",
+                    self.body + "第二集\n2-1街口 夜 外\n字幕：午夜\n△\n林岚：",
+                    "第一集\n1-1街口 日 外\n人物：林岚\n", self.body + "第二集\n林岚：喂。"):
+            with self.subTest(draft=bad):
+                self.inspect_draft(bad, 1, "body")
+
+    def test_numbered_location_requires_distinct_scene_number(self):
+        for gap in (" ", "　"):
+            self.inspect_draft(f"第一集\n1-1{gap}301室 日 内\n△她走了。", 0, "body")
+        self.inspect_draft("第一集\n1-1301 日 内\n△她走了。", 1, "body")
+        self.inspect_draft("1-1 301室 日 内\n△她走了。", 1, "body")
+
+    def test_leaks_and_placeholders(self):
+        for leak in ("**钩子账本：** H01", "【后台分析】", "### CUT001｜0–5秒", "角色名：逐字对白。", "△这里加钩子"):
+            self.inspect_draft(self.body + leak, 1, "body")
+        draft = (SCRIPTS.parent / "assets/templates/screenplay-template.md").read_text(encoding="utf-8")
+        self.inspect_draft(draft, 1)
+        # 每次只残留一条模板说明，防止其他缺项遮蔽漏检。
+        for line in draft.splitlines():
+            if line.startswith(("《", "1-1", "△", "（", "角色名")):
+                with self.subTest(placeholder=line):
+                    self.inspect_draft(self.front + self.body + line + "\n" + self.end, 1)
+
+    def test_input_errors(self):
+        self.inspect_draft(b"\xff", 2)
+        self.inspect_draft("", 2, "invalid")
+        missing = run("check_screenplay.py", str(SCRIPTS / "missing.md"))
+        self.assertEqual(missing.returncode, 2)
+        self.assertFalse(json.loads(missing.stdout)["ok"])
+
+
 class CheckEnvironmentTests(unittest.TestCase):
     def test_sync_mode_requires_python_311(self) -> None:
         completed = run("check_environment.py", "--mode", "sync")
