@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_edition": "feishu",
-  "version": "v22",
-  "date": "2026-12-13",
+  "version": "v23",
+  "date": "2026-12-14",
   "local_exclude": [
     "assets/feishu-base-blueprint.json",
     "references/FEISHU_BASE_LAYOUT.md",

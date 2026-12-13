@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "package": "viral-screenwriter",
-  "edition": "2026-12-13-v22-feishu",
+  "edition": "2026-12-14-v23-feishu",
   "path_base": "package-root",
   "files": [
     {
       "path": "INSTALL.md",
       "bytes": 8241,
-      "sha256": "6c3593496b9a01d8613897b5d20774fbeab580a7eb5f0b2ab0d7162cd6d2c0e7"
+      "sha256": "676fca2b62248629fef8a783b9a09fa40bdbb252cd4279a994bcc0f06f4b23af"
     },
     {
       "path": "SKILL.md",
-      "bytes": 15481,
-      "sha256": "4372043b5e0585564efe8ce0b288aa3abe92d4ddabc86b8a87a1e9da446b52d5"
+      "bytes": 15864,
+      "sha256": "b017e117cbfa25c3715fcc1db6f32b6b1e5ddced4c5f10e59ef49690d5cebdd1"
     },
     {
       "path": "assets/evidence/README.md",
@@ -111,13 +111,13 @@
     },
     {
       "path": "references/character-theme.md",
-      "bytes": 8016,
-      "sha256": "b0bd9c9b12805b8a88063df13367264e38849550bcf63904f397141a4474a5dc"
+      "bytes": 8512,
+      "sha256": "06195a570c68028c499a67075d0952b2277c7ed77816b57d0bcafccfc86d1be3"
     },
     {
       "path": "references/coffee-break-method.md",
-      "bytes": 6016,
-      "sha256": "64cdd32ad84cdd766c46e27eb80eafd109e856899b279abd7b210c547203fd3f"
+      "bytes": 6892,
+      "sha256": "a372952a2e3dcffbcd58e3eab230ddb8ecd35edc650396b198b179c6d0cdc5f4"
     },
     {
       "path": "references/coffee-break/appendix-notes.md",
@@ -291,8 +291,8 @@
     },
     {
       "path": "references/project-delivery.md",
-      "bytes": 6098,
-      "sha256": "e64df325f1350465a0e9507631492b39b24c9344d02b700fa643b0ad344d5c62"
+      "bytes": 6248,
+      "sha256": "bdf26e9aba6a231402c5dac83d2dae1c87959f6ab2b8e808766bae94fa8dd7c6"
     },
     {
       "path": "references/project-evaluation.md",
@@ -336,8 +336,8 @@
     },
     {
       "path": "references/story-scene-structure.md",
-      "bytes": 12630,
-      "sha256": "6b62cf8554e6837f96ee96e94ccf4f9c82524a86c2981d18563cbe3776453dec"
+      "bytes": 12690,
+      "sha256": "3e16a533d403560a2103d514e254a53fa34e0552d3ce88de3cc843c325ec659d"
     },
     {
       "path": "references/storyboard-contract.md",
@@ -394,8 +394,8 @@
   ],
   "entrypoint": "SKILL.md",
   "layout": "method-cards-v1",
-  "packaging_revision": "2026-12-13-v22-dual-editions",
-  "release_version": "v22",
-  "release_date": "2026-12-13",
+  "packaging_revision": "2026-12-14-v23-dual-editions",
+  "release_version": "v23",
+  "release_date": "2026-12-14",
   "workspace_edition": "feishu"
 }

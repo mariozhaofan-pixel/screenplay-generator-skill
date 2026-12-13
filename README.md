@@ -1,11 +1,11 @@
-# 爆款编剧 Skill v22
+# 爆款编剧 Skill v23
 
-当前版本：2026-12-13 v22，提供**本地版**和**飞书版**。两版共用一套自写编剧方法卡和视频反推模块，不含任何书的全文。剧本始终交付 Markdown，每批最多2集；开场带剧情介绍、钩子与记忆锚点，视频模型提示词按需交给使用者已安装的导演skill。
+当前版本：2026-12-14 v23，提供**本地版**和**飞书版**。两版共用一套自写编剧方法卡和视频反推模块，不含任何书的全文。剧本始终交付 Markdown，每批最多2集；开场带剧情介绍、钩子与记忆锚点，视频模型提示词按需交给使用者已安装的导演skill。
 
 | 安装版本 | 工作方式 | ZIP文件名 |
 |---|---|---|
-| 本地版 | 直接在用户项目工作，不询问飞书模式、不登录或部署飞书；通过本地采用稿与导演协作 | `viral-screenwriter_v22_local_2026-12-13.zip` |
-| 飞书版 | 保留本地、加入已有多维表或创建新库的选择；飞书模式按需接入，定稿与采用修订同步同一项目 | `viral-screenwriter_v22_feishu_2026-12-13.zip` |
+| 本地版 | 直接在用户项目工作，不询问飞书模式、不登录或部署飞书；通过本地采用稿与导演协作 | `viral-screenwriter_v23_local_2026-12-14.zip` |
+| 飞书版 | 保留本地、加入已有多维表或创建新库的选择；飞书模式按需接入，定稿与采用修订同步同一项目 | `viral-screenwriter_v23_feishu_2026-12-14.zip` |
 
 两包都以 `viral-screenwriter/` 为唯一技能根目录，技能名均为 `viral-screenwriter`；每台宿主只安装一版。相同名称保持导演的技能发现兼容，切换版本只替换技能目录，不删除或重建用户项目。普通写作不要求安装导演技能，只有实际交接视频提示词时读取对方当前入口。
 
@@ -19,7 +19,9 @@
 - **有对标。** 可以给片名、链接、片段或剧本，也可以只说喜欢的地方。多部作品分别取舍，先守住你指定的人物、关系和结局。看不到的段落会说明，不会编造片中细节。
 - **想写出现场。** 试着说“让我听出这家店已经打烊了”。[场景质感](viral-screenwriter/references/scene-texture.md)讲怎样用声响、光线、物件和停顿影响人物的下一步。快戏给反应留位置，慢戏允许多停一会儿。
 
-成稿后先遮住说明，只读场景，再拿原话逐项对照。想检验改版效果，可用[八道试写题](docs/drafting-evaluation.md)；默认格式新稿另有可选的[结构检查](viral-screenwriter/references/screenplay-format.md#交付前检查)。
+**人物为什么偏偏在这一次改了主意？** 构思和改写时，编剧会主动试用 FTR（势场跃迁分析），从人物一直舍不得放下的东西、慢慢积攒的情绪里，找出让他改变选择的那一刻，看看事后还有什么回不到从前。你不用点名这套方法。模型可自由改造、与原有方法卡结合，或在不合适时略过。轻喜剧里，一个动作就可能够了。
+
+成稿后先遮住说明，只读场景，再拿原话逐项对照。想检验改版效果，可用[试写题与盲读提示](docs/drafting-evaluation.md)。默认格式新稿另有可选的[结构检查](viral-screenwriter/references/screenplay-format.md#交付前检查)。
 
 ## 安装
 
@@ -53,8 +55,8 @@ python -X utf8 scripts/check_environment.py --mode writing
 使用 Python 3.11+ 标准库构建：
 
 ```text
-python -X utf8 tools/package_viral_screenwriter.py --refresh --edition local --output ../viral-screenwriter_v22_local_2026-12-13.zip
-python -X utf8 tools/package_viral_screenwriter.py --edition feishu --output ../viral-screenwriter_v22_feishu_2026-12-13.zip
+python -X utf8 tools/package_viral_screenwriter.py --refresh --edition local --output ../viral-screenwriter_v23_local_2026-12-14.zip
+python -X utf8 tools/package_viral_screenwriter.py --edition feishu --output ../viral-screenwriter_v23_feishu_2026-12-14.zip
 ```
 
 `--refresh` 只更新维护源的完整性清单，以及按规则文件写入的源manifest版本字段与 `packaging_revision`；不加时源目录只读，版本字段与规则不一致即停止。源目录里有缓存、系统或编辑器临时文件（`__pycache__`、`.DS_Store`、`*.pyc`、`*.swp` 等，及git忽略的文件）时构建直接报错并列出路径，删除后重跑。构建在临时目录应用版本差异、重建派生包清单，验证CRC与逐文件SHA256后才替换目标ZIP。两版各自严格小于5,000,000字节、最多200文件、仅一个 `SKILL.md`。发布时同时上传两包，GitHub自动生成的整个仓库源码ZIP含历史技能，不是单技能安装包。
@@ -69,7 +71,7 @@ python -X utf8 tools/test_skill_scripts.py
 
 ## 自动发版
 
-推送形如 `viral-screenwriter-v22-2026-12-13` 的标签（版本与日期须与 `tools/edition_rules.json` 一致），GitHub Actions 自动运行默认路径字数检查和双版回归，构建本地版、飞书版两个ZIP及SHA256，并以固定的简短说明创建 Release（详细记录留在 `docs/CHANGELOG.md`）。升版步骤见上节。
+推送形如 `viral-screenwriter-v23-2026-12-14` 的标签（版本与日期须与 `tools/edition_rules.json` 一致），GitHub Actions 自动运行默认路径字数检查和双版回归，构建本地版、飞书版两个ZIP及SHA256，并以固定的简短说明创建 Release（详细记录留在 `docs/CHANGELOG.md`）。升版步骤见上节。
 
 ## 历史 Script Generator
 
