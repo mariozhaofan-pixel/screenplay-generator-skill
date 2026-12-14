@@ -16,6 +16,7 @@
 | 因果、反转、揭示与伏笔 | [CB03-02/04/05/12–14](coffee-break/ch03-outline.md)、[CB07-05/07/08](coffee-break/ch07-rewrite.md) | 前因—选择—后果；12为物件、13为事件、14为台词回馈。硬拐再选B05-06；悬疑布局、反杀与隐藏身份取[STR-08](library/craft-structure.md)，观众没有具体可担心的事取STR-09，关键事件写得随手取[SCE-09](library/craft-scene.md)。 |
 | 结构、节奏与收束 | [第2章卡](coffee-break/ch02-structure.md)、[CB03-01/06/07/08](coffee-break/ch03-outline.md) | 阶段目标、行动、难题与情绪；按规模适配，不强制场数或反转数；事件多却说不清在讲谁取[PRE-03](library/craft-premise.md)，中段塌取[STR-01/02/03](library/craft-structure.md)，结尾弱取STR-05/06/07。 |
 | 场景、阻力与可见行动 | [CB03-09/10/11](coffee-break/ch03-outline.md)、[CB05-01/03/09/10/11](coffee-break/ch05-draft.md) | 意图、行动、障碍、结果，写成场景正文；空转再选SYN-04/05；说不清这场为何存在取[SCE-01](library/craft-scene.md)，有事却不揪心取SCE-02，交代全靠说取SCE-03/04，顺而不抓人取SCE-05，抉择、兑现没分量取SCE-07/08，反应全靠脸色或场面不便正面写取SCE-10。 |
+| 对手接不住、群戏散、无声戏或走位难懂 | [场面调度与对手戏](scene-performance.md)（本技能练习）、[CB05-11](coffee-break/ch05-draft.md)、[CB07-25](coffee-break/ch07-rewrite.md) | 从人物此刻想做的事出发，写出对方如何插手、谁能察觉、下一步哪里变了。地方缺乏生活感再读[场景质感](scene-texture.md)。 |
 | 对白、潜台词、声口 | [CB06-01至07](coffee-break/ch06-dialogue.md)、[CB07-19至23](coffee-break/ch07-rewrite.md)；说出口不自然时用[台词自然化](dialogue-naturalness.md) | 动机、策略、小谎、对白游戏与说话原则；信息重复/交锋平齐/提示过多再选W01/05/06。 |
 | 修订、压缩、打磨与定稿 | [第7章](coffee-break/ch07-rewrite.md)→[第8章](coffee-break/ch08-polish.md)→[第9章](coffee-break/ch09-finalize.md)，按缺口取卡 | 先修故事与选择，再改具体动作、转场和冗余；交付实际修改。意见含糊、要大改或要评估先读[评估与修改意见](project-evaluation.md)。 |
 | 项目五项材料 | [项目资料方法](project-delivery.md)；[CB10-01/02/12](coffee-break/ch10-pitch.md)与人物卡 | 类型、一句话介绍、梗概、小传、后续故事情节节奏，与正文共用故事状态。 |

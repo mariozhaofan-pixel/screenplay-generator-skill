@@ -6,12 +6,35 @@ import argparse
 import importlib.util
 import json
 from pathlib import Path
+import posixpath
+import runpy
 import shutil
 import sys
 import tempfile
 import zipfile
 
 sys.dont_write_bytecode = True
+
+
+def check_scene_routes(root: Path, archive: zipfile.ZipFile, prefix: str) -> None:
+    # Portable verification checks existing links, but cannot detect deleted routes.
+    markdown_targets = runpy.run_path(str(root / "scripts/verify_portable.py"))["markdown_targets"]
+    scene = "references/scene-performance.md"
+    routes = {
+        "SKILL.md": {scene},
+        "references/method-cards.md": {scene},
+        scene: {"references/dialogue-performance.md", "references/scene-texture.md"},
+    }
+    for page, required in routes.items():
+        text = archive.read(prefix + page).decode("utf-8-sig")
+        targets = {
+            posixpath.normpath(posixpath.join(posixpath.dirname(page), target.split("#", 1)[0]))
+            for target in markdown_targets(text)
+        }
+        assert required <= targets, (archive.filename, page, "missing routes", required - targets)
+    # Only the entry point has edition-specific workspace instructions.
+    for page in {"references/method-cards.md", scene, *routes[scene]}:
+        assert archive.read(prefix + page) == (root / page).read_bytes(), (archive.filename, page)
 
 
 def main() -> None:
@@ -33,6 +56,7 @@ def main() -> None:
             prefix = "viral-screenwriter/"
             entrypoints = [name for name in names if Path(name).name.lower() == "skill.md"]
             assert entrypoints == [prefix + "SKILL.md"]
+            check_scene_routes(root, archive, prefix)
             assert report["bytes"] < 5_000_000
             for relative in rules["local_exclude"]:
                 assert ((prefix + relative) in names) == (edition == "feishu")

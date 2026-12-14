@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "source_edition": "feishu",
-  "version": "v23",
-  "date": "2026-12-14",
+  "version": "v24",
+  "date": "2026-12-15",
   "local_exclude": [
     "assets/feishu-base-blueprint.json",
     "references/FEISHU_BASE_LAYOUT.md",
@@ -14,8 +14,8 @@
   "local_replacements": [
     {
       "path": "SKILL.md",
-      "old": "description: 爆款编剧skill（飞书版）。把一句口述、零散画面、大纲或对标作品发展成可演的中文Markdown剧本。以《The Coffee Break Screenwriter》方法卡构思人物、因果反转、对白与场景质感，支持直接成稿、共创、续写、定点修改、评估及参考片研究。可选飞书协作，定稿及采用修订同步同一项目。",
-      "new": "description: 爆款编剧skill（本地版）。把一句口述、零散画面、大纲或对标作品发展成可演的中文Markdown剧本。以《The Coffee Break Screenwriter》方法卡构思人物、因果反转、对白与场景质感，支持直接成稿、共创、续写、定点修改、评估及参考片研究。直接在本地项目写作，按需交接已安装的导演skill。"
+      "old": "description: 爆款编剧skill（飞书版）。把一句口述、零散画面、大纲或对标作品发展成可演的中文Markdown剧本。用《The Coffee Break Screenwriter》方法卡构思人物与反转，细写对白、表演、场景质感和调度，支持直接成稿、共创、续写、定点修改、评估及参考片研究。可选飞书协作，定稿及采用修订同步同一项目。",
+      "new": "description: 爆款编剧skill（本地版）。把一句口述、零散画面、大纲或对标作品发展成可演的中文Markdown剧本。用《The Coffee Break Screenwriter》方法卡构思人物与反转，细写对白、表演、场景质感和调度，支持直接成稿、共创、续写、定点修改、评估及参考片研究。直接在本地项目写作，按需交接已安装的导演skill。"
     },
     {
       "path": "SKILL.md",
