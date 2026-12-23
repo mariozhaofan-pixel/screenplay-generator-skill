@@ -3,6 +3,23 @@ name: script-generator
 description: Turn a rough story idea, genre brief, reference work, meme premise, episode concept, or user demand into a complete executable screenplay with script-derived image-style and camera-movement prompts, followed by a synchronized director-grade per-CUT storyboard. Use when the user asks for short-video scripts, episodic unit dramas, scene-by-scene screenplays, shot lists, AI-video storyboards, dialogue with catchphrases, character or antagonist design, power-system conflict, strategic confrontation, web-series bibles, or production-ready分镜剧本 with focal length, staging, emotion, dialogue, camera, sound, editing logic, and director intent, especially when the task benefits from web research, open-source project research, trend/meme lookup, dialect/tone research, or adaptation of screenwriting workflows.
 ---
 
+## 公开仓库登记与启动更新
+
+本 Skill 的公开来源固定为 `https://github.com/mariozhaofan-pixel/screenplay-generator-skill`，由 `skills` CLI 管理。首次在一台新宿主使用，或全局锁文件中尚无此条目时，执行
+
+```powershell
+npx --yes skills@latest add https://github.com/mariozhaofan-pixel/screenplay-generator-skill --skill script-generator -g -y
+```
+
+此后每次启动本 Skill 前先执行
+
+```powershell
+npx --yes skills@latest update script-generator -g -y
+```
+
+不传入宿主参数，也不手工指定 Codex、Antigravity 或 Claude，由 `skills` CLI 自动识别可用宿主和全局目录。`add` 只做首次登记，不要在每次启动重复执行。网络不可用时保留本地已安装版本继续工作，恢复网络后补跑 `update`。
+
+
 # 剧本生成器
 
 ## Core Behavior

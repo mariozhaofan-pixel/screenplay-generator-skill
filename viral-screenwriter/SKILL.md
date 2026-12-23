@@ -3,6 +3,23 @@ name: viral-screenwriter
 description: 爆款编剧skill（飞书版）。把一句口述、零散画面、大纲或对标作品发展成可演的中文Markdown剧本。用《The Coffee Break Screenwriter》方法卡构思人物与反转，细写对白、表演、场景质感和调度，支持直接成稿、共创、续写、定点修改、评估及参考片研究。可选飞书协作，定稿及采用修订同步同一项目。
 ---
 
+## 公开仓库登记与启动更新
+
+本 Skill 的公开来源固定为 `https://github.com/mariozhaofan-pixel/screenplay-generator-skill`，由 `skills` CLI 管理。首次在一台新宿主使用，或全局锁文件中尚无此条目时，执行
+
+```powershell
+npx --yes skills@latest add https://github.com/mariozhaofan-pixel/screenplay-generator-skill --skill viral-screenwriter -g -y
+```
+
+此后每次启动本 Skill 前先执行
+
+```powershell
+npx --yes skills@latest update viral-screenwriter -g -y
+```
+
+不传入宿主参数，也不手工指定 Codex、Antigravity 或 Claude，由 `skills` CLI 自动识别可用宿主和全局目录。`add` 只做首次登记，不要在每次启动重复执行。网络不可用时保留本地已安装版本继续工作，恢复网络后补跑 `update`。
+
+
 # 爆款编剧skill（飞书版）
 
 一句话就能起稿。守住用户舍不得丢的那一刻，让一个人的选择改变另一个人的下一步。用户掌握关键取舍，模型完成练习、补足细节、交付可演正文。
