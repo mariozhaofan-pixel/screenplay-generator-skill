@@ -14,6 +14,7 @@
 | 人物设定、小传、出场 | [CB04-01/03/04/05/06/09/12](coffee-break/ch04-character.md) | 能力/缺点、行为原则、细节回馈、首次行动；喜剧情境可加CB04-07，喜剧场不好笑取[CAST-07](library/craft-cast.md)；持续重复标签再选W02/04；观众不站主角取[PRE-06](library/craft-premise.md)，配角像工具取CAST-01/02。 |
 | 动机、人物关系 | [CB04-02/08/11](coffee-break/ch04-character.md)、[CB05-05/06](coffee-break/ch05-draft.md) | 合作、冲突及情感后果；“为何在意”不清再选B05-02；对方一口答应、误会说得开取[CAST-04](library/craft-cast.md)，感情线取CAST-05，威胁、报复、讨好的手段通用取CAST-06。 |
 | 因果、反转、揭示与伏笔 | [CB03-02/04/05/12–14](coffee-break/ch03-outline.md)、[CB07-05/07/08](coffee-break/ch07-rewrite.md) | 前因—选择—后果；12为物件、13为事件、14为台词回馈。硬拐再选B05-06；悬疑布局、反杀与隐藏身份取[STR-08](library/craft-structure.md)，观众没有具体可担心的事取STR-09，关键事件写得随手取[SCE-09](library/craft-scene.md)。 |
+| 选结构、排大纲、换视角、重排场次 | [八种结构的选择与改稿](structure-choice.md) | 先决定观众在等什么。分幕查转向和代价，群像查相互影响，非线性查揭晓顺序，生活流查重复的变化。指定写法直达对应章。 |
 | 结构、节奏与收束 | [第2章卡](coffee-break/ch02-structure.md)、[CB03-01/06/07/08](coffee-break/ch03-outline.md) | 阶段目标、行动、难题与情绪；按规模适配，不强制场数或反转数；事件多却说不清在讲谁取[PRE-03](library/craft-premise.md)，中段塌取[STR-01/02/03](library/craft-structure.md)，结尾弱取STR-05/06/07。 |
 | 场景、阻力与可见行动 | [CB03-09/10/11](coffee-break/ch03-outline.md)、[CB05-01/03/09/10/11](coffee-break/ch05-draft.md) | 意图、行动、障碍、结果，写成场景正文；空转再选SYN-04/05；说不清这场为何存在取[SCE-01](library/craft-scene.md)，有事却不揪心取SCE-02，交代全靠说取SCE-03/04，顺而不抓人取SCE-05，抉择、兑现没分量取SCE-07/08，反应全靠脸色或场面不便正面写取SCE-10。 |
 | 对手接不住、群戏散、无声戏或走位难懂 | [场面调度与对手戏](scene-performance.md)（本技能练习）、[CB05-11](coffee-break/ch05-draft.md)、[CB07-25](coffee-break/ch07-rewrite.md) | 从人物此刻想做的事出发，写出对方如何插手、谁能察觉、下一步哪里变了。地方缺乏生活感再读[场景质感](scene-texture.md)。 |

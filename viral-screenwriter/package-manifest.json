@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "package": "viral-screenwriter",
-  "edition": "2026-12-15-v24-feishu",
+  "edition": "2026-12-26-v25-feishu",
   "path_base": "package-root",
   "files": [
     {
       "path": "INSTALL.md",
-      "bytes": 8241,
-      "sha256": "755a9c2e6112da0b47206c64ad68a58573feeab8d4d8ef41838faa65862778b5"
+      "bytes": 8417,
+      "sha256": "19a1912ee6626188c9997f992639a121b8c7faf530e995a5c17960dc85e9da9b"
     },
     {
       "path": "SKILL.md",
-      "bytes": 16014,
-      "sha256": "de0eaf0f5daf99534480a05df5ff0294799848e41f219780615aa9a152359c28"
+      "bytes": 14270,
+      "sha256": "98d975ed2155182b79fbc1359252f492c4f1719da17ad318c67cf75b16898652"
     },
     {
       "path": "assets/evidence/README.md",
@@ -116,8 +116,8 @@
     },
     {
       "path": "references/coffee-break-method.md",
-      "bytes": 6588,
-      "sha256": "418dfc0fa9e689573dca9db907fd90538deb25753851e4d86b8f637a2650f60c"
+      "bytes": 6536,
+      "sha256": "c9566f490ee2745bfb323f16021865ec2a27ad3d902e0a1bc002c9caa243e842"
     },
     {
       "path": "references/coffee-break/appendix-notes.md",
@@ -231,8 +231,8 @@
     },
     {
       "path": "references/exercise-orchestration.md",
-      "bytes": 6699,
-      "sha256": "4d7e26bb738e343363dfb9b08a9f7dc32907f6774cc8e9a543ce228f2af3d3b2"
+      "bytes": 7092,
+      "sha256": "90d0faac3b9c621e097bf6eb61f77fb02cf673011d67a097fa6bbd7ba6206398"
     },
     {
       "path": "references/feishu-workspace.md",
@@ -281,8 +281,8 @@
     },
     {
       "path": "references/method-cards.md",
-      "bytes": 10306,
-      "sha256": "17bf5fad3e342bbfbbcad7aa69a4e3338d219736ade1e0728ee56c9719f3111b"
+      "bytes": 10586,
+      "sha256": "620c930d6d034d5d6895decf422c177cb78fcaf6ed8965d060e90c90f22a1861"
     },
     {
       "path": "references/microdrama-compliance.md",
@@ -291,13 +291,13 @@
     },
     {
       "path": "references/project-delivery.md",
-      "bytes": 6248,
-      "sha256": "bdf26e9aba6a231402c5dac83d2dae1c87959f6ab2b8e808766bae94fa8dd7c6"
+      "bytes": 6293,
+      "sha256": "0405e65f895332db695f46ea1db90f79228f04e0aa2d046a87bd6ce2cae24afc"
     },
     {
       "path": "references/project-evaluation.md",
-      "bytes": 7129,
-      "sha256": "8a2a13c252cc91c22a083a9bb70c26c475cf674a2aff1867fa09ccac78a2afa2"
+      "bytes": 7541,
+      "sha256": "e5d5b92aeda17167e9a629fb8fa5db034c2d424a1fd0ded70af9162b9b8ff252"
     },
     {
       "path": "references/project-feedback.md",
@@ -306,8 +306,8 @@
     },
     {
       "path": "references/reference-to-original.md",
-      "bytes": 16200,
-      "sha256": "c1ba047a9277863ca6663963d085005c0f5806deea4b4753053a11d24f446ca7"
+      "bytes": 16570,
+      "sha256": "2b9099d1d93756ba50b1cf3ae28f75bec3d681372866f0c4ae455f0cddf2fc2a"
     },
     {
       "path": "references/research-protocol.md",
@@ -331,18 +331,18 @@
     },
     {
       "path": "references/shortform-craft.md",
-      "bytes": 11985,
-      "sha256": "cb76724770bb3341a724a7dc8acf39bdfd369888c642fb3d06170eb09a63b131"
+      "bytes": 12342,
+      "sha256": "44d5f6249564612605caca850f446f396f03136255780da0757272c86cd2b889"
     },
     {
       "path": "references/soul-questioning.md",
-      "bytes": 3638,
-      "sha256": "e0b7c8063ea9fe1b7c637e29fa31efc04f45b566c76a348d8a7134a2bc5c9f64"
+      "bytes": 3755,
+      "sha256": "5a927f8abf8c75ca9f24f7e9ae35616937d6a524fb9956019780417641765cbb"
     },
     {
       "path": "references/story-scene-structure.md",
-      "bytes": 13569,
-      "sha256": "03d65712f6207c3f83f130b3cb7a3432b29665223c8a7ea2cc0b76fdb44750fa"
+      "bytes": 13691,
+      "sha256": "18ea3d4d04efa611a918f665d720114458935e862b30c8be731d36ca071a6063"
     },
     {
       "path": "references/storyboard-contract.md",
@@ -353,6 +353,21 @@
       "path": "references/storyboard-revision.md",
       "bytes": 5299,
       "sha256": "c358d298bfa1e31e1e487c43a0191dc049a7751ed918535a99bbf9bf223976f5"
+    },
+    {
+      "path": "references/structure-arcs.md",
+      "bytes": 8946,
+      "sha256": "862dbb64cd2a3651f3914f8aff57680be082535048910d96374e03a9c96aaefb"
+    },
+    {
+      "path": "references/structure-choice.md",
+      "bytes": 3972,
+      "sha256": "6f740354074cc53937e05c53bc20fd0fc67ff3f72c9b3335cf2345bd921614da"
+    },
+    {
+      "path": "references/structure-weave.md",
+      "bytes": 9468,
+      "sha256": "d62e3225ee04e5550d825ee0a6551a450b2bd690c533d1fa0c3a485aca54c2f0"
     },
     {
       "path": "references/viral-rules.md",
@@ -399,8 +414,8 @@
   ],
   "entrypoint": "SKILL.md",
   "layout": "method-cards-v1",
-  "packaging_revision": "2026-12-15-v24-dual-editions",
-  "release_version": "v24",
-  "release_date": "2026-12-15",
+  "packaging_revision": "2026-12-26-v25-dual-editions",
+  "release_version": "v25",
+  "release_date": "2026-12-26",
   "workspace_edition": "feishu"
 }

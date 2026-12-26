@@ -1,6 +1,6 @@
 # 爆款编剧skill：飞书版（含视频模块）
 
-版本：2026-12-15 v24 飞书版
+版本：2026-12-26 v25 飞书版
 
 与本地版共用同一套编剧方法卡，飞书协作为可选模式。这个目录可以整体复制到另一台电脑；包内文字资料、模板、执行卡与视频反推代码不依赖原电脑的盘符或用户名。普通编剧功能独立可用，视频模型提示词按需交给你已安装的导演skill。
 
@@ -26,6 +26,7 @@
 
 ## 随包内容
 
+- [八种故事结构](references/structure-choice.md)及配套练习。可以点名结构，也可以直接说“这三个人各写各的，怎么让他们互相影响？”
 - Coffee Break 全部127张方法卡和补书卡（立项、结构、场景、人物四组，另有克龙、沃尔特、斯奈德专卡；[方法卡总索引](references/method-cards.md)），人物/结构/对白方法、项目交付与对标研究流程。
 - [格式附件的完整段落文字](assets/templates/delivery-reference-text.md)、[可填写Markdown模板](assets/templates/screenplay-template.md)及[格式规范](references/screenplay-format.md)。
 - [完整视频反推模块](modules/video-reverse-storyboard/MODULE.md)，包括参考协议与4个配套脚本，由主入口按需读取；整个ZIP只有主目录一个`SKILL.md`，不需要另装同名技能。

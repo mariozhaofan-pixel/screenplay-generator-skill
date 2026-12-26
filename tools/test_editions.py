@@ -16,13 +16,25 @@ import zipfile
 sys.dont_write_bytecode = True
 
 
-def check_scene_routes(root: Path, archive: zipfile.ZipFile, prefix: str) -> None:
+def check_craft_routes(root: Path, archive: zipfile.ZipFile, prefix: str) -> None:
     # Portable verification checks existing links, but cannot detect deleted routes.
     markdown_targets = runpy.run_path(str(root / "scripts/verify_portable.py"))["markdown_targets"]
     scene = "references/scene-performance.md"
+    choice = "references/structure-choice.md"
+    chapters = {
+        "references/structure-arcs.md": ("三幕式", "五幕式", "救猫咪", "英雄之旅"),
+        "references/structure-weave.md": ("起承转合", "多线群像", "环形与非线性", "反结构"),
+    }
     routes = {
-        "SKILL.md": {scene},
-        "references/method-cards.md": {scene},
+        "SKILL.md": {scene, choice},
+        "references/method-cards.md": {scene, choice},
+        "references/coffee-break-method.md": {choice},
+        "references/exercise-orchestration.md": {choice},
+        "references/project-delivery.md": {choice},
+        "references/story-scene-structure.md": {choice, *chapters},
+        "references/project-evaluation.md": {choice},
+        "references/shortform-craft.md": {choice},
+        "references/reference-to-original.md": {choice},
         scene: {"references/dialogue-performance.md", "references/scene-texture.md"},
     }
     for page, required in routes.items():
@@ -32,8 +44,17 @@ def check_scene_routes(root: Path, archive: zipfile.ZipFile, prefix: str) -> Non
             for target in markdown_targets(text)
         }
         assert required <= targets, (archive.filename, page, "missing routes", required - targets)
+    # A page can exist while its chapter links have broken.
+    links = set(markdown_targets(archive.read(prefix + choice).decode("utf-8-sig")))
+    for page, headings in chapters.items():
+        lines = archive.read(prefix + page).decode("utf-8-sig").splitlines()
+        for heading in headings:
+            link = f"{posixpath.basename(page)}#{heading}"
+            assert link in links, (archive.filename, choice, "missing chapter link", link)
+            assert lines.count(f"## {heading}") == 1, (archive.filename, "invalid chapter", link)
     # Only the entry point has edition-specific workspace instructions.
-    for page in {"references/method-cards.md", scene, *routes[scene]}:
+    shared = set(routes).union(*routes.values()) - {"SKILL.md"}
+    for page in sorted(shared):
         assert archive.read(prefix + page) == (root / page).read_bytes(), (archive.filename, page)
 
 
@@ -56,7 +77,7 @@ def main() -> None:
             prefix = "viral-screenwriter/"
             entrypoints = [name for name in names if Path(name).name.lower() == "skill.md"]
             assert entrypoints == [prefix + "SKILL.md"]
-            check_scene_routes(root, archive, prefix)
+            check_craft_routes(root, archive, prefix)
             assert report["bytes"] < 5_000_000
             for relative in rules["local_exclude"]:
                 assert ((prefix + relative) in names) == (edition == "feishu")
